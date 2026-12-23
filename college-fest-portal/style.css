@@ -1,0 +1,29 @@
+:root{--ink:#1b1464;--bg:#f3f6ff;--pink:#d6165f;--sun:#ffc531;--card:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Trebuchet MS',sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;min-height:100vh;display:flex;flex-direction:column}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:1rem 5%;background:var(--ink)}
+header a{color:#fff;text-decoration:none}
+.logo{font-weight:bold;font-size:1.3rem}
+nav{display:flex;gap:1.5rem}
+nav a.active{color:var(--sun);border-bottom:2px solid}
+#menu{display:none}
+main{flex:1;width:min(900px,90%);margin:2rem auto}
+h1{font-size:2.2rem;line-height:1.15;margin-bottom:1rem}
+h2{margin:2rem 0 .5rem}
+.hero{background:var(--sun);padding:3rem 2rem;border-radius:0 80px 0 80px}
+.hero h1{font-size:clamp(2.5rem,9vw,5rem)}
+.count{font-size:1.3rem;font-weight:bold;margin:1rem 0}
+.btn{display:inline-block;background:var(--pink);color:#fff;border:0;padding:.8rem 1.4rem;border-radius:6px;font:inherit;text-decoration:none;cursor:pointer}
+.list{padding-left:1.2rem}
+input,select,textarea{width:100%;padding:.7rem;border:1px solid #99a;border-radius:6px;font:inherit}
+form{display:grid;gap:1rem;max-width:480px}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}
+.filters button,#menu{padding:.4rem 1rem;border:1px solid var(--ink);background:var(--card);color:var(--ink);border-radius:20px;cursor:pointer}
+.filters .on{background:var(--ink);color:#fff}
+.event{display:flex;justify-content:space-between;gap:1rem;background:var(--card);padding:1rem;margin-bottom:.7rem;border-left:6px solid var(--pink)}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.gallery button,#box div{height:180px;border:0;background:linear-gradient(135deg,var(--ink),var(--pink));color:#fff;font:bold 1.2rem 'Trebuchet MS',sans-serif;cursor:pointer}
+dialog{margin:auto;padding:1rem;border:0;width:min(500px,90%)}
+#box div{display:grid;place-items:center;height:300px;margin-bottom:1rem}
+footer{text-align:center;padding:1rem;background:var(--ink);color:#fff}
+@media(max-width:650px){#menu{display:block}nav{display:none;width:100%;flex-direction:column;gap:.5rem;padding-top:1rem}nav.open{display:flex}}
